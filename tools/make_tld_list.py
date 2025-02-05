@@ -1,6 +1,8 @@
 import requests
 
 
+import utils.transport
+import utils.session
 def get_content(url: str) -> str:
     response = requests.get(
         url=url,
